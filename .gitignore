@@ -211,3 +211,14 @@ __marimo__/
 
 # Output of experiments.py
 files/experiments/
+
+# Secrets and credentials
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+id_rsa*
+id_ed25519*
+credentials*.json
+secrets.*
